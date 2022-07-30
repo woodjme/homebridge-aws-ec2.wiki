@@ -1,5 +1,12 @@
 TODO
 
+## 1. Create a IAM User
+
+It's recommended to create a dedicated IAM User for Homebridge that only has access to start/stop specific EC2 instances. When creating the user you need to programmatic access.
+
+[Create a IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
+
+## 2. Create a IAM Policy
 
 Example AWS Policy that allows EC2 instances with tag `homebridgeControl: true` to be stopped or started. 
 ```json
@@ -27,3 +34,10 @@ Example AWS Policy that allows EC2 instances with tag `homebridgeControl: true` 
     ]
 }
 ```
+
+## 3. Assign the IAM Policy to the IAM User
+
+## 4. Tag EC2 Instances
+
+## 5. Configure Homebridge
+
