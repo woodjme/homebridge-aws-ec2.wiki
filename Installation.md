@@ -2,7 +2,9 @@ TODO
 
 ## 1. Create a IAM User
 
-It's recommended to create a dedicated IAM User for Homebridge that only has access to start/stop specific EC2 instances. When creating the user you need to programmatic access.
+It's recommended to create a dedicated IAM User for Homebridge that only has access to start/stop specific EC2 instances. 
+
+**When creating the user you need to select programmatic access.**
 
 [Create a IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
 
