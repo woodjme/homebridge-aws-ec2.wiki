@@ -1,7 +1,7 @@
 TODO
 
 
-Example AWS Policy that allows EC2 instances with tag `homebridge: true` to be stopped or started. 
+Example AWS Policy that allows EC2 instances with tag `homebridgeControl: true` to be stopped or started. 
 ```json
 {
     "Version": "2012-10-17",
